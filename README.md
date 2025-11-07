@@ -1,9 +1,9 @@
-# 🧮 Gelb-Schwarz-Weiß Rechner (Python GUI)  
-# 🧮 Yellow-Black-White Calculator (Python GUI)
+#  Gelb-Schwarz-Weiß Rechner (Python GUI)  
+#  Yellow-Black-White Calculator (Python GUI)
 
 ---
 
-## 📘 Projektübersicht / Project Overview
+##  Projektübersicht / Project Overview
 **Deutsch:**  
 Dieses Projekt ist ein grafischer **Taschenrechner**, der mit **Python** und der **Tkinter**-Bibliothek entwickelt wurde.  
 Er führt die vier Grundrechenarten – Addition, Subtraktion, Multiplikation und Division – in einer übersichtlichen und benutzerfreundlichen Oberfläche aus.  
@@ -18,7 +18,7 @@ The project demonstrates knowledge of GUI programming, event handling, and struc
 
 ---
 
-## 💻 Technologien & Werkzeuge / Technologies & Tools
+##  Technologien & Werkzeuge / Technologies & Tools
 - **Sprache / Language:** Python 3  
 - **Bibliothek / Library:** Tkinter (GUI-Entwicklung / GUI development)  
 - **Editor:** Visual Studio Code  
@@ -28,7 +28,7 @@ The project demonstrates knowledge of GUI programming, event handling, and struc
 
 ---
 
-## ⚙️ Funktionen / Features
+##  Funktionen / Features
 **Deutsch:**  
 - Addition, Subtraktion, Multiplikation und Division  
 - Fehlerbehandlung bei ungültigen Eingaben (z. B. Division durch Null)  
@@ -45,7 +45,7 @@ The project demonstrates knowledge of GUI programming, event handling, and struc
 
 ---
 
-## 🧾 Beispielausgabe / Example Usage
+##  Beispielausgabe / Example Usage
 **Deutsch:**  
 Beim Start öffnet sich ein gelbes Fenster mit einem weißen Eingabefeld und schwarzen Tasten.
 Anzeige: 7 + 8 =
